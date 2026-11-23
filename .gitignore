@@ -1,8 +1,9 @@
 .DS_Store
 
-# Dataset (trop lourd pour Git, partagé à part — voir README)
+# Dataset (trop lourd pour Git, partagé à part)
 raw/
 data/
+processed/
 
 # Python / Jupyter
 __pycache__/

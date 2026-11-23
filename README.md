@@ -1,5 +1,15 @@
 # Autonomous Driving Car
 
+## Environnement
+
+```bash
+python3 -m venv .env
+source .env/bin/activate
+pip install -r requirements.txt
+```
+
+Dans VS Code / Jupyter, choisir le kernel `.env/bin/python`.
+
 ## Données
 
 Le dataset n'est **pas** dans Git (≈ 2 Go). Pour l'obtenir :
