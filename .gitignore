@@ -13,5 +13,8 @@ __pycache__/
 venv/
 .env
 
-# Trained models
-models/
+# Trained models (only the results and the best network are shared)
+models/*
+!models/dataset_comparison.csv
+!models/pretrained_comparison.csv
+!models/resnet18_finetune_s0.pt
