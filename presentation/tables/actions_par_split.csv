@@ -1,0 +1,6 @@
+action,backward,forward,left,right
+split,,,,
+test,120,446,2293,19
+test_other_day,81,73,191,19
+train,366,2266,9376,30
+val,101,343,1818,62

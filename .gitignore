@@ -5,6 +5,9 @@ raw/
 data/
 processed/
 
+# Our own notes for the defense (not part of the deliverable)
+presentation/notes/
+
 # Python / Jupyter
 __pycache__/
 *.pyc
